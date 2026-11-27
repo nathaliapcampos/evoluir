@@ -35,7 +35,8 @@
 
 
     function converterTempo (horas, minutos) {
-        const tempoTotal = 
+        const tempoTotal = horas * 60 + minutos;
+        return tempoTotal;
 
     }
 
@@ -45,3 +46,7 @@
     console.log(calcularQuest(479));
     console.log(calcularQuest(480));
     console.log(calcularQuest(630));
+
+    console.log(converterTempo(4, 50));   // deve mostrar 290
+    console.log(converterTempo(2, 0));    // deve mostrar 120
+    console.log(converterTempo(0, 20));   // deve mostrar 20
